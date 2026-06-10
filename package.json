@@ -1,0 +1,45 @@
+{
+  "name": "liquid-foam",
+  "version": "0.1.0",
+  "description": "Dependency-free, buildless WebGL2 field of liquid-glass bubbles: a tinted glass sheet of drifting, merging metaballs that refracts a living backdrop, with a clear pocket the cursor carries through the foam.",
+  "type": "module",
+  "main": "src/liquid-foam.js",
+  "module": "src/liquid-foam.js",
+  "exports": {
+    ".": {
+      "import": "./src/liquid-foam.js",
+      "default": "./src/liquid-foam.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/liquid-foam.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check src/liquid-foam.js"
+  },
+  "keywords": [
+    "liquid-glass",
+    "webgl",
+    "webgl2",
+    "metaball",
+    "foam",
+    "refraction",
+    "shader",
+    "glassmorphism",
+    "canvas",
+    "background"
+  ],
+  "homepage": "https://github.com/jbbixler/liquid-foam#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jbbixler/liquid-foam.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jbbixler/liquid-foam/issues"
+  },
+  "author": "Jared Bixler",
+  "license": "MIT"
+}
